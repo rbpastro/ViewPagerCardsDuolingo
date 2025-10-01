@@ -1,10 +1,10 @@
 <resources>
     <string name="app_name">ViewPagerCards</string>
 
-    <string name="title_1">Cool card</string>
-    <string name="title_2">Ok card</string>
-    <string name="title_3">Bad card</string>
-    <string name="title_4">Ugly card</string>
+    <string name="title_1">AI for Everyone</string>
+    <string name="title_2">Human-Centered AI</string>
+    <string name="title_3">Responsible AI</string>
+    <string name="title_4">AI in Action</string>
 
-    <string name="text_1">Lorem ipsum dolor sit amet, consectetur adipiscing elit.  Etiam eget ligula eu lectus lobortis condimentum.</string>
+    <string name="text_1">Leverage the latest AI technologies to accelerate your business growth.</string>
 </resources>
